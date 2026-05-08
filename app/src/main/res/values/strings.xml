@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Top Gesture Controller</string>
+    <string name="accessibility_service_label">Top Gesture Controller navigation</string>
+    <string name="accessibility_service_description">Used for gesture-based navigation actions such as Home, Back, Recents, notifications, and quick settings.</string>
+    <string name="onboarding_welcome_title">Top Gesture Controller</string>
+    <string name="onboarding_welcome_body">Transform the top of your screen into a smart gesture zone. Works on every Android device — notch, punch-hole, or flat.</string>
+    <string name="onboarding_overlay_title">Overlay Permission</string>
+    <string name="onboarding_overlay_body">We need to draw a tiny, transparent touch area at the top of your screen. Only that area captures gestures — everything else passes through.</string>
+    <string name="onboarding_accessibility_title">Accessibility Service</string>
+    <string name="onboarding_accessibility_body">Required only for navigation gestures (Home, Back, Recents). We never read, collect, or share any data from your device.</string>
+    <string name="onboarding_ready_title">You\'re All Set!</string>
+    <string name="onboarding_ready_body">Tap the button below to activate your top gesture area. You can customise every gesture from the main screen.</string>
+    <string name="compliance_notice">Accessibility is used only after your consent for gesture-based navigation actions like Home, Back, Recents, notifications, and quick settings.</string>
+</resources>
